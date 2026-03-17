@@ -12,10 +12,14 @@
 APP_NAME = "対話型商品レコメンド生成AIアプリ"
 USER_ICON_FILE_PATH = "./images/user_icon.jpg"
 AI_ICON_FILE_PATH = "./images/ai_icon.jpg"
+WARNING_ICON = ":material/warning:"
 ERROR_ICON = ":material/error:"
 CHAT_INPUT_HELPER_TEXT = "こちらからお探しの商品の特徴や名前を入力してください。"
 SPINNER_TEXT = "レコメンドする商品の検討中..."
-
+STOCK_LOW_STATUS = "残りわずか"
+STOCK_LOW_MESSAGE = "ご好評につき、在庫数が残りわずかです。購入をご希望の場合、お早目のご注文をおすすめいたします。"
+STOCK_OUT_STATUS = "なし"
+STOCK_OUT_MESSAGE = "申し訳ございませんが、本商品は品切れとなっております。入荷までもうしばらくお待ちください。"
 
 # ==========================================
 # ログ出力系
